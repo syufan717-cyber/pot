@@ -1,0 +1,22 @@
+body {
+  font-family: Arial;
+  background: #f6f7f9;
+  padding: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 6px;
+  background: #1677ff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.order {
+  background: #fff;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+}

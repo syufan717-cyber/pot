@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>校园第三方接单平台</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>请选择你的身份</h1>
+
+<button onclick="goRunner()">我是接单者</button>
+<button onclick="goAdmin()">🔐 管理员入口</button>
+
+<script>
+  function goRunner() {
+    location.href = "runner.html";
+  }
+
+  function goAdmin() {
+    const pwd = prompt("请输入管理员密码");
+    if (pwd === "181016") {
+      location.href = "admin.html";
+    } else {
+      alert("密码错误");
+    }
+  }
+</script>
+
+</body>
+</html>
